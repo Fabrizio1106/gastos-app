@@ -11,10 +11,10 @@ Estado: ⬜ pendiente · 🟨 en curso · ✅ hecho
 ## Fase 0 — Entorno, Git y esqueleto andante 🟨
 | Paso | Qué | Hecho cuando… |
 |---|---|---|
-| 0.1 | Inventario e instalación de herramientas base (git, Docker, Python/uv, Node) en WSL | Todas responden `--version` |
-| 0.2 | Linux esencial: sistema de archivos, permisos, paquetes (apt) | Fabricio navega y explica `ls -la` |
-| 0.3 | Git + GitHub: identidad, llave SSH, repo, `.gitignore`, protección de `main` | Primer PR mergeado |
-| 0.4 | Estructura del monorepo + `CLAUDE.md` + `docs/` | Estructura en `main` |
+| 0.1 ✅ | Inventario e instalación de herramientas base (git, Docker, Python/uv, Node) en WSL | Todas responden `--version` |
+| 0.2 ✅ | Linux esencial: sistema de archivos, permisos, paquetes (apt) | Fabricio navega y explica `ls -la` |
+| 0.3 ✅ | Git + GitHub: identidad, llave SSH, repo, `.gitignore`, protección de `main` | Primer PR mergeado |
+| 0.4 ✅ | Estructura del monorepo + `CLAUDE.md` + `docs/` | Estructura en `main` |
 | 0.5 | PostgreSQL en Docker Compose | `psql` conecta al contenedor |
 | 0.6 | Esqueleto: FastAPI `/health` (consulta la BD) + página React que lo muestra | Navegador muestra "API ok · DB ok" |
 | 0.7 | CI básico en GitHub Actions (lint + tests) | PR con check verde |
@@ -79,5 +79,5 @@ Estado: ⬜ pendiente · 🟨 en curso · ✅ hecho
 
 ## Decisiones pendientes
 - Regla de recomendación de gasto/ahorro (por ejemplo, 50/30/20 o presupuesto por categoría) → Fase 1.
-- Docker Desktop (integración WSL) vs Docker Engine nativo en Ubuntu → Paso 0.1.
+- ~~Docker Desktop (integración WSL) vs Docker Engine nativo en Ubuntu → Paso 0.1.~~ ✅ Resuelta: Docker Engine nativo ([ADR 0001](adr/0001-docker-engine-nativo.md)).
 - Arquitectura AWS a $0 → Fase 6.
