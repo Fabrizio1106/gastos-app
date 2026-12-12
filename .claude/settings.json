@@ -11,7 +11,8 @@
       "Read(.env.*.local)",
       "Bash(git commit *)",
       "Bash(git push *)",
-      "Bash(gh pr merge *)"
+      "Bash(gh pr merge *)",
+      "Bash(docker compose config *)"
     ]
   }
 }
