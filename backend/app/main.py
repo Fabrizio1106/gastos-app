@@ -1,12 +1,12 @@
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
-from .db import check_db
+from app.db import check_db
 
 app = FastAPI(
     title="Gastos API",
     description="API de gestión de gastos",
-    version="1.0.0",
+    version="0.1.0",
 )
 
 
