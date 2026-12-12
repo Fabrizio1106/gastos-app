@@ -17,7 +17,7 @@ Estado: ⬜ pendiente · 🟨 en curso · ✅ hecho
 | 0.4 ✅ | Estructura del monorepo + `CLAUDE.md` + `docs/` | Estructura en `main` |
 | 0.5 ✅ | PostgreSQL en Docker Compose | `psql` conecta al contenedor |
 | 0.6 ✅ | Esqueleto: FastAPI `/health` (consulta la BD) + página React que lo muestra | Navegador muestra "API ok · DB ok" |
-| 0.7 | CI básico en GitHub Actions (lint + tests) | PR con check verde |
+| 0.7 ✅ | CI básico en GitHub Actions (lint + tests) | PR con check verde |
 | 0.8 | Agente `code-reviewer` + flujo de PR con revisión | Un PR revisado por el agente |
 | 0.9 | AWS seguro: MFA en root, AWS Budget $1, usuario IAM Identity Center | Alerta de budget activa |
 | 0.10 | Manual Fase 0 | `docs/manuales/fase-0-entorno.md` |
