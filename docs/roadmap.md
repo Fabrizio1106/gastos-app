@@ -15,7 +15,7 @@ Estado: ⬜ pendiente · 🟨 en curso · ✅ hecho
 | 0.2 ✅ | Linux esencial: sistema de archivos, permisos, paquetes (apt) | Fabricio navega y explica `ls -la` |
 | 0.3 ✅ | Git + GitHub: identidad, llave SSH, repo, `.gitignore`, protección de `main` | Primer PR mergeado |
 | 0.4 ✅ | Estructura del monorepo + `CLAUDE.md` + `docs/` | Estructura en `main` |
-| 0.5 | PostgreSQL en Docker Compose | `psql` conecta al contenedor |
+| 0.5 ✅ | PostgreSQL en Docker Compose | `psql` conecta al contenedor |
 | 0.6 | Esqueleto: FastAPI `/health` (consulta la BD) + página React que lo muestra | Navegador muestra "API ok · DB ok" |
 | 0.7 | CI básico en GitHub Actions (lint + tests) | PR con check verde |
 | 0.8 | Agente `code-reviewer` + flujo de PR con revisión | Un PR revisado por el agente |
