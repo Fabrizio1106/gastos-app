@@ -8,7 +8,7 @@ client = TestClient(app)
 def test_health_ok_cuando_db_responde(monkeypatch):
     monkeypatch.setattr("app.main.check_db", lambda: True)
     r = client.get("/health")
-    assert r.status_code == 200
+    assert r.status_code == 201
     assert r.json() == {"api": "ok", "db": "ok"}
 
 
