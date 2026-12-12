@@ -20,17 +20,19 @@ def check_db() -> bool:
         password = os.environ["POSTGRES_PASSWORD"]
         database = os.environ["POSTGRES_DB"]
 
-        with psycopg.connect(
-            host=host,
-            port=port,
-            user=user,
-            password=password,
-            dbname=database,
-            connect_timeout=2,
-        ) as conn:
-            with conn.cursor() as cur:
-                cur.execute("SELECT 1")
-                cur.fetchone()
+        with (
+            psycopg.connect(
+                host=host,
+                port=port,
+                user=user,
+                password=password,
+                dbname=database,
+                connect_timeout=2,
+            ) as conn,
+            conn.cursor() as cur,
+        ):
+            cur.execute("SELECT 1")
+            cur.fetchone()
 
         return True
 

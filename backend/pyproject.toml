@@ -12,7 +12,28 @@ dependencies = [
 dev = [
     "httpx2>=2.18.1",
     "pytest>=9.2.0",
+    "ruff>=0.17.7",
 ]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+# target-version se deduce de requires-python (>=3.14).
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle (errores de estilo)
+    "W",   # pycodestyle (advertencias)
+    "F",   # Pyflakes (imports sin usar, nombres indefinidos)
+    "I",   # isort (orden de imports)
+    "B",   # flake8-bugbear (bugs probables)
+    "UP",  # pyupgrade (sintaxis moderna de Python)
+    "S",   # flake8-bandit (seguridad)
+    "SIM", # flake8-simplify
+]
+
+[tool.ruff.lint.per-file-ignores]
+# En pytest, assert es la forma normal de verificar.
+"tests/**" = ["S101"]
