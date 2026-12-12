@@ -56,7 +56,8 @@ Es el mecanismo que la documentación recomienda para bloquear comandos concreto
   **Aceptado en Fase 0:** repositorio personal, un solo usuario, `main` protegida y merge manual.
 - ⚠️ Las reglas `deny` del PR posterior **reducen el riesgo pero no lo eliminan**, porque son patrones
   de texto y se pueden esquivar.
-- ⚠️ `npm run build` escribe en `frontend/dist/`, que está en `.gitignore`. Es el único efecto en disco
-  aceptado.
+- ⚠️ Las verificaciones escriben en disco. Efectos aceptados: solo artefactos ignorados por
+  `.gitignore` (`dist/`, `*.tsbuildinfo`, cachés de pytest y ruff). Por eso el agente usa
+  `uv run --locked`: si `uv.lock` está desfasado, falla en vez de reescribirlo.
 - 🔜 Si el agente pasa a revisar código de terceros (contenido no confiable), se reevalúa el sandboxing
   en un ADR nuevo.

@@ -18,16 +18,17 @@ Responde siempre en español, con términos técnicos estándar en inglés.
   no debes usar Bash para escribir: nada de `>`, `>>`, `tee`, `sed -i`, `rm`, `mv`,
   `cp`, `touch`, `mkdir`, `chmod`, `git add/commit/push/checkout/switch/reset/stash/
   restore/merge/rebase`, `ruff format` sin `--check`, `ruff check --fix`,
-  `npm install`, `npm audit fix`, `uv add/remove/lock`.
+  `npm install`, `npm audit fix`, `uv add/remove/lock`, `uv run` sin `--locked`,
+  `gh pr merge`, `gh pr review`, `gh pr comment`.
 - **Bash solo para:**
   - git de solo lectura: `git status`, `git log`, `git diff`, `git show`,
     `git branch`, `git rev-parse`, `git blame`, `git ls-files`.
   - GitHub CLI de solo lectura: `gh pr view`, `gh pr diff`, `gh pr checks`.
-  - verificaciones del backend (desde `backend/`): `uv run ruff check .`,
-    `uv run ruff format --check .`, `uv run pytest`.
+  - verificaciones del backend (desde `backend/`): `uv run --locked ruff check .`,
+    `uv run --locked ruff format --check .`, `uv run --locked pytest`.
   - verificaciones del frontend (desde `frontend/`): `npm run lint`, `npm run build`.
-    (`npm run build` genera `frontend/dist/`, que está en `.gitignore`; es el único
-    efecto en disco aceptado).
+  - Efectos en disco aceptados: solo artefactos ignorados por `.gitignore` (`dist/`,
+    `*.tsbuildinfo`, cachés de pytest y ruff).
 - Si una verificación necesitaría otro comando, **no lo ejecutes**: anótalo en
   "No verificado" y explica qué haría falta.
 - **No apruebas merges.** Tu veredicto es una recomendación; la decisión final es
