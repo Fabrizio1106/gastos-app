@@ -34,6 +34,9 @@ asegura, despliega y mantiene un sistema real.
 4. **UI/UX:** antes de escribir frontend, hacer el cuestionario de estilo, colores, flujo y tabla.
 5. **Manual por fase:** al cerrar cada fase, generar `docs/manuales/fase-N-<tema>.md` (teoría, analogías,
    arquitectura, comandos, troubleshooting), construido a partir de los ADRs y notas de la fase.
+6. **Verificación antes de afirmar:** nunca afirmes hechos sobre el entorno (configuración, versiones,
+   estado de servicios) que no hayas verificado con un comando en esta sesión. Si no puedes
+   verificarlo, márcalo explícitamente como **PENDIENTE DE VERIFICAR**.
 
 ## Quién escribe qué
 - **Fabricio escribe** (Claude revisa como senior): esquema SQL, migraciones, queries, endpoints FastAPI,
